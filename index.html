@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashborad</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body class="home-page">
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <a href="#" class="active">Overview</a>
+    <a href="payroll.html">Payroll</a>
+    <a href="payslip.html">Payslip</a>
+</div>
+
+<!-- Main content -->
+<div class="main">
+    <!-- Top Bar -->
+<div class="top-bar">
+    <h3>Good Morning !!!</h3>
+    <div class="top-right">
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+        </div>
+        <div class="icon">
+            🔔
+        </div>
+        <img src="/assests/profile.jpg" alt="Profile" class="profile-pic">
+    </div>
+</div>
+
+    <!-- Cards -->
+    <div class="summary-cards">
+    <div class="card">
+        <div class="icon"><i class="fas fa-users"></i></div>
+        <div class="text">Total Employees</div>
+    </div>
+    <div class="card">
+        <div class="icon"><i class="fas fa-user"></i></div>
+        <div class="text">Number Of Leave</div>
+    </div>
+    <div class="card">
+        <div class="icon"><i class="fas fa-user-plus"></i></div>
+        <div class="text">New Employee’s</div>
+    </div>
+    <div class="card">
+        <div class="icon"><i class="fas fa-plane"></i></div>
+        <div class="text">Holiday of this Year</div>
+    </div>
+</div>
+
+
+    <!-- Bottom section -->
+    <div class="bottom-section">
+        <!-- Calendar -->
+        <div class="calendar">
+            <div class="calendar-header">
+                <button id="prev">&#10094;</button>
+                <span id="month-year"></span>
+                <button id="next">&#10095;</button>
+            </div>
+            <div class="calendar-days">
+                <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div>
+                <div>Thu</div><div>Fri</div><div>Sat</div>
+            </div>
+            <div class="calendar-dates" id="calendar-dates"></div>
+        </div>
+
+        <!-- Meetings -->
+        <div class="meetings">
+    <div class="meetings-header">
+        <h4>Upcoming Meetings</h4>
+        <a href="#" class="view-all">View All</a>
+    </div>
+
+    <div class="card">Client Meeting - 10.00 AM</div>
+    <div class="card">Team Meeting - 11.00 AM</div>
+    <div class="card">HR Interview - 2.00 PM</div>
+    <div class="card">Client Meeting - 4.00 PM</div>
+</div>
+
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

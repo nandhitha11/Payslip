@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page payroll-page">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="index.html">Overview</a>
+    <a href="payroll.html" class="active">Payroll</a>
+    <a href="payslip.html">Payslip</a>
+  </div>
+
+  <!-- Main content -->
+  <div class="main">
+    <h2>Submit Payroll</h2>
+    <form id="payrollForm" class="payroll-grid">
+        <div class="field"><label>Name:</label><input type="text" required></div>
+        <div class="field"><label>Role:</label><input type="text" required></div>
+        <div class="field"><label>Employee ID:</label><input type="text" required></div>
+        <div class="field"><label>Date:</label><input type="date" required></div>
+        <div class="field"><label>Working Days:</label><input type="number" required></div>
+        <div class="field"><label>Basic Salary:</label><input type="number" required></div>
+        <div class="field"><label>Total Salary:</label><input type="number" required></div>
+        <div class="field"><label>Present Days:</label><input type="number" required></div>
+        <div class="field"><label>Leave Days:</label><input type="number" required></div>
+        <div class="field"><label>Additions:</label><input type="number" required></div>
+        <div class="field"><label>Deductions:</label><input type="number" required></div>
+        <button type="submit" class="btn btn-yellow">Submit Payroll</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payslip</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body class="home-page payroll-page">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="index.html">Overview</a>
+    <a href="payroll.html">Payroll</a>
+    <a href="payslip.html" class="active">Payslip</a>
+  </div>
+
+  <!-- Main content -->
+  <div class="main">
+    <div class="payroll-header">
+      <h2>Employee Payslip</h2>
+      <button id="downloadPDF" class="btn btn-yellow"><i class="fa-solid fa-download"></i> Download PDF</button>
+    </div>
+
+    <!-- Payslip Display -->
+    <div id="payslipContainer" class="payroll-card">
+      <table>
+        <tbody id="payslipData">
+          <!-- Data will be loaded here from localStorage -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
